@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026.12.05 台北午後散步手帳 · 給老婆的旅途記事</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="2026.12.05 台北午後散步手帳 · 小水滴的熱血旅程 ☀️🧡" />
+  <meta property="og:description" content="14:35 總統府 ➔ 15:43 競選總部 · 68 分鐘從藍天薰衣草切換到暖橘街頭的專屬互動四格日記" />
+  <meta property="og:image" content="https://cruiseben-create.github.io/taipei-afternoon-20261205/og-cover.jpg" />
+  <meta property="og:url" content="https://cruiseben-create.github.io/taipei-afternoon-20261205/" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #2f2621;
+      overflow-x: hidden;
+    }
+
+    .font-serif-tc {
+      font-family: "Songti TC", "Noto Serif TC", "PMingLiU", Georgia, serif;
+    }
+
+    /* Watercolor sketchbook paper texture */
+    .paper-sheet {
+      background-color: #fdf9f1;
+      background-image:
+        radial-gradient(rgba(150, 126, 102, 0.14) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(91, 164, 207, 0.07) 0%, rgba(166, 127, 168, 0.05) 38%, rgba(234, 108, 40, 0.08) 76%, rgba(245, 166, 35, 0.07) 100%);
+      background-size: 20px 20px, 100% 100%;
+      box-shadow:
+        0 18px 45px rgba(38, 25, 14, 0.16),
+        0 2px 6px rgba(38, 25, 14, 0.08);
+    }
+
+    /* Washi tape accents */
+    .washi-lavender {
+      background: repeating-linear-gradient(
+        -45deg,
+        rgba(176, 138, 184, 0.72),
+        rgba(176, 138, 184, 0.72) 8px,
+        rgba(205, 175, 212, 0.72) 8px,
+        rgba(205, 175, 212, 0.72) 16px
+      );
+      box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+    }
+    .washi-orange {
+      background: repeating-linear-gradient(
+        45deg,
+        rgba(240, 132, 66, 0.75),
+        rgba(240, 132, 66, 0.75) 8px,
+        rgba(249, 175, 114, 0.75) 8px,
+        rgba(249, 175, 114, 0.75) 16px
+      );
+      box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+    }
+    .washi-sky {
+      background: repeating-linear-gradient(
+        -35deg,
+        rgba(116, 182, 219, 0.68),
+        rgba(116, 182, 219, 0.68) 8px,
+        rgba(167, 211, 236, 0.68) 8px,
+        rgba(167, 211, 236, 0.68) 16px
+      );
+      box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+    }
+
+    /* Hand-drawn comic border */
+    .comic-frame {
+      border: 2.5px solid #3c2f27;
+      border-radius: 14px;
+      box-shadow: 5px 6px 0px rgba(60, 47, 39, 0.14);
+      position: relative;
+      overflow: hidden;
+      background: #fffdf8;
+    }
+
+    /* Speech bubbles */
+    .speech-bubble {
+      position: relative;
+      background: rgba(255, 253, 248, 0.95);
+      border: 2px solid #3c2f27;
+      border-radius: 16px;
+      box-shadow: 3px 3px 0px rgba(60, 47, 39, 0.16);
+      transition: transform 0.45s cubic-bezier(0.22, 1.25, 0.36, 1), opacity 0.45s ease;
+    }
+    .speech-bubble.pop-hidden {
+      opacity: 0;
+      transform: translateY(14px) scale(0.92);
+    }
+    .speech-bubble.pop-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    /* Animations */
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes floatSoft {
+      0%, 100% { transform: translateY(0px) rotate(-1deg); }
+      50% { transform: translateY(-7px) rotate(2deg); }
+    }
+    @keyframes petalDrift {
+      0% { transform: translate(0, 0) rotate(0deg); opacity: 0; }
+      15% { opacity: 0.85; }
+      85% { opacity: 0.75; }
+      100% { transform: translate(55px, 65px) rotate(160deg); opacity: 0; }
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.35; transform: scale(0.96); }
+      50% { opacity: 0.72; transform: scale(1.06); }
+    }
+    @keyframes shutterFlash {
+      0% { opacity: 0.92; }
+      100% { opacity: 0; }
+    }
+    @keyframes stampThump {
+      0% { transform: scale(2.1) rotate(-18deg); opacity: 0; }
+      65% { transform: scale(0.92) rotate(-7deg); opacity: 1; }
+      100% { transform: scale(1) rotate(-8deg); opacity: 0.92; }
+    }
+    @keyframes bubbleRise {
+      0% { transform: translateY(0) scale(0.7); opacity: 0.95; }
+      100% { transform: translateY(-48px) scale(1.15); opacity: 0; }
+    }
+    @keyframes noteFloat {
+      0%, 100% { transform: translateY(0) rotate(-6deg); opacity: 0.85; }
+      50% { transform: translateY(-10px) rotate(8deg); opacity: 1; }
+    }
+    @keyframes comicBurst {
+      0%, 100% { transform: scale(1) rotate(-2deg); }
+      50% { transform: scale(1.07) rotate(2deg); }
+    }
+
+    .anim-sun-spin { animation: spinSlow 24s linear infinite; }
+    .anim-float { animation: floatSoft 3.6s ease-in-out infinite; }
+    .anim-float-delay { animation: floatSoft 4.2s ease-in-out 0.9s infinite; }
+    .anim-petal-1 { animation: petalDrift 6.5s ease-in-out infinite; }
+    .anim-petal-2 { animation: petalDrift 8.2s ease-in-out 2.1s infinite; }
+    .anim-petal-3 { animation: petalDrift 7.1s ease-in-out 4.0s infinite; }
+    .anim-glow { animation: pulseGlow 3.2s ease-in-out infinite; }
+    .anim-note { animation: noteFloat 2.8s ease-in-out infinite; }
+    .anim-burst { animation: comicBurst 2.4s ease-in-out infinite; }
+    .shutter-active { animation: shutterFlash 0.48s ease-out forwards; }
+    .stamp-active { animation: stampThump 0.42s cubic-bezier(0.22, 1.3, 0.36, 1) forwards; }
+
+    /* Panel reveal */
+    .journal-panel {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.65s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .journal-panel.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Polaroid card */
+    .polaroid {
+      background: #ffffff;
+      padding: 10px 10px 30px 10px;
+      border-radius: 4px;
+      box-shadow: 0 8px 22px rgba(47, 38, 33, 0.16), 0 1px 3px rgba(47, 38, 33, 0.1);
+      transition: transform 0.32s cubic-bezier(0.22, 1.25, 0.36, 1), box-shadow 0.32s ease;
+      cursor: pointer;
+    }
+    .polaroid:hover {
+      transform: translateY(-6px) rotate(0deg) scale(1.02) !important;
+      box-shadow: 0 16px 32px rgba(47, 38, 33, 0.22);
+      z-index: 10;
+    }
+
+    /* Image layer crossfade */
+    .stage-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity 0.55s ease, transform 0.6s ease;
+    }
+    .photo-layer {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .showing-photo .photo-layer {
+      opacity: 1;
+    }
+    .showing-photo .art-layer {
+      opacity: 0;
+    }
+
+    /* Envelope animation */
+    .envelope-flap {
+      transform-origin: top center;
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .envelope-open .envelope-flap {
+      transform: rotateX(180deg);
+    }
+    .letter-card {
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: max-height 0.8s ease, opacity 0.65s ease 0.18s, margin-top 0.5s ease;
+    }
+    .envelope-open .letter-card {
+      max-height: 700px;
+      opacity: 1;
+      margin-top: 16px;
+    }
+
+    /* Custom stamp style */
+    .ink-stamp {
+      border: 3px double #d6492a;
+      color: #d6492a;
+      border-radius: 50%;
+      background: rgba(253, 249, 241, 0.85);
+      box-shadow: inset 0 0 0 2px rgba(214, 73, 42, 0.2);
+    }
+
+    /* Smooth sticky progress pill */
+    .sticky-nav {
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      background: rgba(253, 249, 241, 0.92);
+      border-bottom: 1.5px dashed rgba(109, 93, 83, 0.3);
+    }
+
+    /* Confetti particles */
+    .confetti-piece {
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+      font-size: 18px;
+      animation: confettiFall 1.8s ease-out forwards;
+    }
+    @keyframes confettiFall {
+      0% { transform: translate(0, 0) rotate(0deg) scale(0.7); opacity: 1; }
+      100% { transform: translate(var(--dx), var(--dy)) rotate(var(--rot)) scale(1.1); opacity: 0; }
+    }
+
+    /* Active autoplay ring */
+    .panel-spotlight {
+      box-shadow: 0 0 0 4px rgba(234, 108, 40, 0.35), 0 18px 40px rgba(47, 38, 33, 0.14);
+    }
+  </style>
+</head>
+<body class="bg-[#efe6d8] min-h-screen py-4 px-2 sm:py-8 sm:px-4">
+  <main class="max-w-4xl mx-auto paper-sheet rounded-2xl border border-[#e3d7c5] relative overflow-hidden">
+
+    <!-- Decorative corner washi tapes -->
+    <div class="washi-lavender w-28 h-6 absolute -top-1 left-6 -rotate-6 opacity-90 pointer-events-none z-10"></div>
+    <div class="washi-orange w-28 h-6 absolute -top-1 right-6 rotate-6 opacity-90 pointer-events-none z-10"></div>
+
+    <!-- Cover Header -->
+    <header class="pt-10 pb-6 px-5 sm:px-10 text-center border-b-2 border-dashed border-[#dfd2be] relative">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#fffaf0] border border-[#d9c8b1] text-xs font-medium tracking-wider text-[#7a6354] mb-3 shadow-sm">
+        <span>📅 2026.12.05 (六)</span>
+        <span class="opacity-40">|</span>
+        <span>TAIPEI AFTERNOON LOG</span>
+      </div>
+
+      <h1 class="font-serif-tc text-2xl sm:text-4xl font-bold text-[#2f2621] tracking-wide leading-tight">
+        台北午後散步手帳
+      </h1>
+      <p class="mt-2 text-sm sm:text-base text-[#6d5d53] max-w-xl mx-auto leading-relaxed">
+        14:35 總統府 ➔ 15:43 沈伯洋競選總部 ·
+        <span class="font-semibold text-[#c95b24]">68 分鐘從藍天薰衣草切換到暖橘街頭</span>的四格回憶日記
+      </p>
+
+      <!-- Action Controls -->
+      <div class="mt-5 flex flex-wrap items-center justify-center gap-2.5">
+        <button id="btnAutoPlay" type="button"
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#ea6c28] hover:bg-[#d65b1a] active:scale-95 text-white text-xs sm:text-sm font-semibold shadow-md transition cursor-pointer">
+          <span id="playIcon">▶</span>
+          <span id="playLabel">播放動態四格故事</span>
+        </button>
+
+        <button id="btnToggleAllPhotos" type="button"
+          class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white hover:bg-[#faf3e7] active:scale-95 text-[#3c2f27] border border-[#d6c7b2] text-xs sm:text-sm font-medium shadow-sm transition cursor-pointer">
+          <span>🔄</span>
+          <span id="toggleAllLabel">切換看現場原圖</span>
+        </button>
+
+        <button id="btnSound" type="button"
+          class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-white hover:bg-[#faf3e7] active:scale-95 text-[#6d5d53] border border-[#d6c7b2] text-xs font-medium shadow-sm transition cursor-pointer"
+          title="開關互動音效">
+          <span id="soundIcon">🔊</span>
+          <span id="soundLabel">音效開</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Sticky Hand-Drawn Route Progress & Bubble Tea Meter -->
+    <nav class="sticky top-0 z-30 sticky-nav px-3 sm:px-8 py-2.5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <!-- Route checkpoints -->
+        <div class="flex items-center justify-between sm:justify-start gap-1 sm:gap-2 overflow-x-auto pb-0.5 sm:pb-0">
+          <button data-target="panel-1" class="nav-stop active-stop flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold transition cursor-pointer bg-[#5ba4cf]/15 text-[#2c6b91] border border-[#5ba4cf]/40 shrink-0">
+            <span>☀️</span><span>14:35 總統府</span>
+          </button>
+          <span class="text-[#b8a794] text-xs shrink-0">┄</span>
+          <button data-target="panel-2" class="nav-stop flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium transition cursor-pointer text-[#6d5d53] hover:bg-[#f2e8d9] border border-transparent shrink-0">
+            <span>🚶‍♀️</span><span>15:05 散步中</span>
+          </button>
+          <span class="text-[#b8a794] text-xs shrink-0">┄</span>
+          <button data-target="panel-3" class="nav-stop flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium transition cursor-pointer text-[#6d5d53] hover:bg-[#f2e8d9] border border-transparent shrink-0">
+            <span>🔥</span><span>15:43 總部</span>
+          </button>
+          <span class="text-[#b8a794] text-xs shrink-0">┄</span>
+          <button data-target="panel-4" class="nav-stop flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium transition cursor-pointer text-[#6d5d53] hover:bg-[#f2e8d9] border border-transparent shrink-0">
+            <span>💌</span><span>今日收藏</span>
+          </button>
+        </div>
+
+        <!-- Bubble tea progress indicator -->
+        <div class="flex items-center justify-between sm:justify-end gap-2 text-xs text-[#6d5d53] bg-[#fffaf0] px-3 py-1 rounded-full border border-[#e3d5c1] shrink-0">
+          <span>🧋 手搖飲電量</span>
+          <div class="w-16 h-2.5 bg-[#eadfce] rounded-full overflow-hidden border border-[#d6c4ac]">
+            <div id="teaBar" class="h-full bg-gradient-to-r from-[#d49653] to-[#a86a32] transition-all duration-700" style="width: 100%;"></div>
+          </div>
+          <span id="teaText" class="font-semibold text-[#8c5828] tabular-nums min-w-[44px] text-right">100%</span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main 4-Panel Comic & Journal Body -->
+    <div class="px-4 sm:px-10 py-7 space-y-10">
+
+      <!-- ==================== PANEL 01 ==================== -->
+      <section id="panel-1" data-step="1" class="journal-panel rounded-2xl p-4 sm:p-6 bg-gradient-to-br from-[#f3f9fd] via-[#fdf9f1] to-[#f8f1f8] border border-[#dce6ee] shadow-sm transition-shadow">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-md bg-[#3c2f27] text-[#fdf9f1] text-xs font-bold tracking-wider">第 01 格</span>
+            <span class="text-xs sm:text-sm font-bold text-[#2f668a]">14:35 · 總統府前｜藍天逆光悠閒模式</span>
+          </div>
+          <div class="flex items-center gap-1.5 text-xs text-[#7c6d63]">
+            <span>色票</span>
+            <span class="w-3.5 h-3.5 rounded-full bg-[#6cb3dc] border border-white shadow-sm" title="台北晴空藍"></span>
+            <span class="w-3.5 h-3.5 rounded-full bg-[#b84b44] border border-white shadow-sm" title="總統府紅磚"></span>
+            <span class="w-3.5 h-3.5 rounded-full bg-[#b794b8] border border-white shadow-sm" title="老婆的薰衣草紫襯衫"></span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
+          <!-- Illustration / Photo Interactive Frame -->
+          <div class="md:col-span-7">
+            <div id="stage-1" class="comic-frame aspect-[3/4] w-full max-w-[420px] mx-auto select-none">
+              <!-- Watercolor Art Layer -->
+              <img src="assets/panel1.jpg" alt="14:35 總統府水彩插畫" class="stage-img art-layer" />
+              <!-- Real Photo Layer -->
+              <img src="assets/photo1.jpg" alt="14:35 總統府現場原圖" class="stage-img photo-layer" />
+
+              <!-- Animated Sunbeam & Petals Overlay (Art mode) -->
+              <div class="art-overlay pointer-events-none absolute inset-0 overflow-hidden transition-opacity duration-500">
+                <!-- Rotating warm sun glow top-left -->
+                <svg class="anim-sun-spin absolute -top-12 -left-12 w-36 h-36 opacity-55" viewBox="0 0 120 120" fill="none">
+                  <circle cx="60" cy="60" r="20" fill="#fff4b8" />
+                  <g stroke="#ffe07d" stroke-width="3" stroke-linecap="round">
+                    <line x1="60" y1="6" x2="60" y2="24" />
+                    <line x1="60" y1="96" x2="60" y2="114" />
+                    <line x1="6" y1="60" x2="24" y2="60" />
+                    <line x1="96" y1="60" x2="114" y2="60" />
+                    <line x1="21" y1="21" x2="34" y2="34" />
+                    <line x1="86" y1="86" x2="99" y2="99" />
+                    <line x1="99" y1="21" x2="86" y2="34" />
+                    <line x1="34" y1="86" x2="21" y2="99" />
+                  </g>
+                </svg>
+                <!-- Drifting pink bush petals -->
+                <span class="anim-petal-1 absolute top-1/4 left-1/4 text-sm">🌸</span>
+                <span class="anim-petal-2 absolute top-1/2 left-10 text-xs">✨</span>
+                <span class="anim-petal-3 absolute top-1/3 right-1/3 text-xs">🌸</span>
+                <!-- Little floating drink sticker -->
+                <div class="anim-float absolute bottom-14 left-3 bg-[#fffdf8]/90 border border-[#3c2f27] rounded-full px-2.5 py-0.5 text-xs font-bold text-[#7c4d26] shadow-sm">
+                  🧋 剛買的手搖飲！
+                </div>
+              </div>
+
+              <!-- Shutter Flash Overlay -->
+              <div id="flash-1" class="pointer-events-none absolute inset-0 bg-white opacity-0"></div>
+
+              <!-- Corner Photo/Art Switch Button -->
+              <button type="button" data-flip="1"
+                class="flip-btn absolute bottom-3 right-3 z-20 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#2f2621]/85 hover:bg-[#2f2621] text-[#fdf9f1] text-xs font-semibold shadow-md backdrop-blur-sm transition active:scale-95 cursor-pointer">
+                <span>📷</span>
+                <span class="flip-label">翻看現場原圖</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Comic Bubbles & Handwritten Story Column -->
+          <div class="md:col-span-5 space-y-4">
+            <div class="speech-bubble pop-hidden p-4" data-pop="1">
+              <div class="flex items-center gap-2 mb-1.5">
+                <span class="px-2 py-0.5 rounded-full bg-[#efe1f0] text-[#6d4570] text-xs font-bold">老婆</span>
+                <span class="text-xs text-[#9c8c80]">14:35</span>
+              </div>
+              <p class="text-sm sm:text-base font-medium text-[#2f2621] leading-relaxed">
+                「今天陽光跟微風也太剛好了吧～<br/>快趁太陽公公露臉，幫我跟總統府拍一張！」
+              </p>
+            </div>
+
+            <div class="speech-bubble pop-hidden p-4 bg-[#f4f9fd]" data-pop="1">
+              <div class="flex items-center gap-2 mb-1.5">
+                <span class="px-2 py-0.5 rounded-full bg-[#d8ecf8] text-[#265f82] text-xs font-bold">📷 攝影師老公</span>
+              </div>
+              <p class="text-sm text-[#433932] leading-relaxed">
+                「藍天、紅磚高塔、還有逆光下被風吹起的頭髮——這張根本是午後散步寫真集封面！」
+              </p>
+            </div>
+
+            <!-- Journal Margin Note -->
+            <div class="p-3.5 rounded-xl bg-[#fffaf0] border border-dashed border-[#d6c4ab] text-xs sm:text-sm text-[#6d5d53] space-y-1.5">
+              <div class="font-bold text-[#3c2f27] flex items-center gap-1.5">
+                <span>📝</span><span>手帳小觀察</span>
+              </div>
+              <p class="leading-relaxed">
+                此刻右手還穩穩握著一杯<strong>冰涼手搖飲</strong>（重要伏筆 👀），草坪上的小粉花正開著，整個台北午後悠閒到讓人想慢下來。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Route Connector 1 -> 2 -->
+      <div class="flex items-center justify-center gap-3 text-xs font-medium text-[#8a7666]">
+        <div class="h-px w-12 sm:w-20 border-t-2 border-dashed border-[#cbbba7]"></div>
+        <span class="px-3 py-1 rounded-full bg-[#fffaf0] border border-[#e0d1bc] shadow-sm">
+          🚶‍♀️ 沿著台北樹蔭人行道散步中 · 約 30 分鐘後 🚶‍♂️
+        </span>
+        <div class="h-px w-12 sm:w-20 border-t-2 border-dashed border-[#cbbba7]"></div>
+      </div>
+
+      <!-- ==================== PANEL 02 ==================== -->
+      <section id="panel-2" data-step="2" class="journal-panel rounded-2xl p-4 sm:p-6 bg-gradient-to-r from-[#f4f8f2] via-[#fdf9f1] to-[#fff2e6] border border-[#e5d8c5] shadow-sm transition-shadow">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-md bg-[#3c2f27] text-[#fdf9f1] text-xs font-bold tracking-wider">第 02 格</span>
+            <span class="text-xs sm:text-sm font-bold text-[#995c26]">15:05 · 移動途中｜手搖飲消失之謎（純插畫番外篇）</span>
+          </div>
+          <span class="px-2.5 py-0.5 rounded-full bg-[#fdefdf] text-[#b85a1c] border border-[#f2c9a0] text-xs font-semibold">
+            ✨ 補完兩張照片間的日常
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
+          <!-- Story & Interactive Boba Sip on Left (desktop) -->
+          <div class="md:col-span-5 order-2 md:order-1 space-y-4">
+            <div class="speech-bubble pop-hidden p-4" data-pop="2">
+              <div class="flex items-center gap-2 mb-1.5">
+                <span class="px-2 py-0.5 rounded-full bg-[#efe1f0] text-[#6d4570] text-xs font-bold">老婆</span>
+                <span class="text-xs text-[#9c8c80]">邊走邊喝</span>
+              </div>
+              <p class="text-sm sm:text-base font-medium text-[#2f2621] leading-relaxed">
+                「邊走邊聊天，這杯手搖飲怎麼不知不覺就要吸到底啦～😆」
+              </p>
+            </div>
+
+            <div class="speech-bubble pop-hidden p-4 bg-[#fff7ee]" data-pop="2">
+              <div class="flex items-center gap-2 mb-1.5">
+                <span class="px-2 py-0.5 rounded-full bg-[#fde4cc] text-[#9e4c17] text-xs font-bold">📷 攝影師老公</span>
+              </div>
+              <p class="text-sm text-[#433932] leading-relaxed">
+                「剛好把體力條補滿！你看前面光線都變橘色了，下一站聽說超熱鬧喔！」
+              </p>
+            </div>
+
+            <!-- Interactive Mini Game: Sip the Boba! -->
+            <div class="p-4 rounded-xl bg-[#fffaf0] border-2 border-dashed border-[#e2b98a] space-y-2.5 relative overflow-hidden">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs sm:text-sm font-bold text-[#7c491e]">🧋 互動彩蛋：幫這杯手搖飲收尾！</span>
+                <span id="sipStatus" class="text-xs font-semibold text-[#c95b24]">剩 3 口</span>
+              </div>
+              <div class="w-full h-3 bg-[#efe3d1] rounded-full overflow-hidden border border-[#dac3a5]">
+                <div id="sipMeter" class="h-full bg-gradient-to-r from-[#d49653] to-[#f08b3e] transition-all duration-300" style="width: 75%;"></div>
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-1">
+                <button id="btnSip" type="button"
+                  class="px-3.5 py-1.5 rounded-full bg-[#d97b34] hover:bg-[#c26722] active:scale-95 text-white text-xs font-semibold shadow-sm transition cursor-pointer">
+                  吸一大口！😋
+                </button>
+                <span id="sipMsg" class="text-xs text-[#7c6b5d]">點按鈕觸發動畫</span>
+              </div>
+              <div id="sipFloatArea" class="pointer-events-none absolute inset-0"></div>
+            </div>
+          </div>
+
+          <!-- Watercolor Illustration 2 -->
+          <div class="md:col-span-7 order-1 md:order-2">
+            <div class="comic-frame aspect-[3/4] w-full max-w-[420px] mx-auto select-none">
+              <img src="assets/panel2.jpg" alt="15:05 夫妻台北街頭散步水彩插畫" class="stage-img" />
+              <!-- Subtle floating musical notes & color shift pill -->
+              <div class="pointer-events-none absolute inset-0">
+                <span class="anim-note absolute top-8 left-7 text-xl text-[#5ba4cf] drop-shadow">♪</span>
+                <span class="anim-note absolute top-16 right-8 text-lg text-[#ea6c28] drop-shadow" style="animation-delay:0.8s;">♫</span>
+                <div class="anim-float-delay absolute bottom-3 left-3 right-3 flex justify-between items-center">
+                  <span class="px-2.5 py-1 rounded-full bg-[#fffdf8]/90 border border-[#3c2f27] text-xs font-bold text-[#3a6b8a] shadow-sm">
+                    藍天散步 ➔
+                  </span>
+                  <span class="px-2.5 py-1 rounded-full bg-[#fff4e8]/95 border border-[#c95b24] text-xs font-bold text-[#c95b24] shadow-sm">
+                    ➔ 暖橘熱區！
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Comic Vibe-Shift Transition Banner -->
+      <div class="relative py-3 px-4 rounded-xl bg-gradient-to-r from-[#e8f3fa] via-[#ffe6cc] to-[#ffd2ad] border-2 border-[#3c2f27] text-center overflow-hidden shadow-sm">
+        <div class="relative z-10 flex flex-wrap items-center justify-center gap-2 text-xs sm:text-sm font-extrabold text-[#3c2f27] tracking-wide">
+          <span class="anim-burst inline-block">⚡</span>
+          <span>畫風突變！68 分鐘後色溫瞬間切換：悠閒午後 ➔ 台北應援熱血現場</span>
+          <span class="anim-burst inline-block">🔥</span>
+        </div>
+      </div>
+
+      <!-- ==================== PANEL 03 ==================== -->
+      <section id="panel-3" data-step="3" class="journal-panel rounded-2xl p-4 sm:p-6 bg-gradient-to-br from-[#fff5eb] via-[#fdf9f1] to-[#ffead9] border border-[#f2d0b3] shadow-sm transition-shadow">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-md bg-[#ea6c28] text-white text-xs font-bold tracking-wider">第 03 格</span>
+            <span class="text-xs sm:text-sm font-bold text-[#c44e14]">15:43 · 沈伯洋競選總部｜③ 台北順起來熱血模式</span>
+          </div>
+          <div class="flex items-center gap-1.5 text-xs text-[#7c6d63]">
+            <span>色票</span>
+            <span class="w-3.5 h-3.5 rounded-full bg-[#ea6c28] border border-white shadow-sm" title="應援暖橘"></span>
+            <span class="w-3.5 h-3.5 rounded-full bg-[#d63638] border border-white shadow-sm" title="3號亮紅"></span>
+            <span class="w-3.5 h-3.5 rounded-full bg-[#f0be2d] border border-white shadow-sm" title="車輛改道黃"></span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
+          <!-- Illustration / Photo Interactive Frame -->
+          <div class="md:col-span-7">
+            <div id="stage-3" class="comic-frame aspect-[3/4] w-full max-w-[420px] mx-auto select-none">
+              <img src="assets/panel3.jpg" alt="15:43 沈伯洋競選總部水彩插畫" class="stage-img art-layer" />
+              <img src="assets/photo2.jpg" alt="15:43 沈伯洋競選總部現場原圖" class="stage-img photo-layer" />
+
+              <!-- Animated Energy Overlays (Art mode) -->
+              <div class="art-overlay pointer-events-none absolute inset-0 overflow-hidden transition-opacity duration-500">
+                <!-- Warm glowing bokeh -->
+                <div class="anim-glow absolute -top-6 -right-6 w-28 h-28 rounded-full bg-[#ff9b42]/35 blur-xl"></div>
+                <div class="anim-glow absolute bottom-16 -left-6 w-24 h-24 rounded-full bg-[#ff7a29]/30 blur-xl" style="animation-delay:1.2s;"></div>
+
+                <!-- Comic pop badge top-left -->
+                <div class="anim-burst absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-[#fff8eb]/95 border-2 border-[#d6492a] text-xs font-extrabold text-[#d6492a] shadow-sm -rotate-3">
+                  ③ 台北順起來！
+                </div>
+                <!-- Cute floating sparkles -->
+                <span class="anim-float absolute top-14 right-4 text-lg">✨</span>
+                <span class="anim-float-delay absolute bottom-16 left-4 text-base">🧡</span>
+              </div>
+
+              <!-- Shutter Flash Overlay -->
+              <div id="flash-3" class="pointer-events-none absolute inset-0 bg-white opacity-0"></div>
+
+              <!-- Corner Photo/Art Switch Button -->
+              <button type="button" data-flip="3"
+                class="flip-btn absolute bottom-3 right-3 z-20 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#2f2621]/85 hover:bg-[#2f2621] text-[#fdf9f1] text-xs font-semibold shadow-md backdrop-blur-sm transition active:scale-95 cursor-pointer">
+                <span>📷</span>
+                <span class="flip-label">翻看現場原圖</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Comic Bubbles & Interactive Stamp -->
+          <div class="md:col-span-5 space-y-4">
+            <div class="speech-bubble pop-hidden p-4 border-[#c95b24]" data-pop="3">
+              <div class="flex items-center gap-2 mb-1.5">
+                <span class="px-2 py-0.5 rounded-full bg-[#efe1f0] text-[#6d4570] text-xs font-bold">老婆</span>
+                <span class="text-xs text-[#9c8c80]">15:43</span>
+              </div>
+              <p class="text-sm sm:text-base font-medium text-[#2f2621] leading-relaxed">
+                「哇～現場人也太多太熱鬧了吧！<br/>快趁空檔幫我跟這個大橘色看板拍一張 ✨」
+              </p>
+            </div>
+
+            <div class="speech-bubble pop-hidden p-4 bg-[#fff6ed]" data-pop="3">
+              <div class="flex items-center gap-2 mb-1.5">
+                <span class="px-2 py-0.5 rounded-full bg-[#fde4cc] text-[#9e4c17] text-xs font-bold">📷 攝影師老公</span>
+              </div>
+              <p class="text-sm text-[#433932] leading-relaxed">
+                「穿越『車輛改道』護欄跟人海成功卡位！而且確認完畢：剛剛那杯手搖飲已經正式功成身退 😂」
+              </p>
+            </div>
+
+            <!-- Interactive Stamp Card -->
+            <div class="p-4 rounded-xl bg-[#fffaf0] border-2 border-dashed border-[#e8a87c] flex items-center justify-between gap-3">
+              <div class="space-y-1">
+                <div class="text-xs sm:text-sm font-bold text-[#3c2f27]">📮 手帳紀念印章</div>
+                <p id="stampHint" class="text-xs text-[#7c6b5d]">點右邊印章框，為今天蓋上「到此一遊」戳章！</p>
+              </div>
+              <button id="btnStamp" type="button"
+                class="shrink-0 w-24 h-24 rounded-full border-2 border-dashed border-[#d9956c] bg-[#fff5eb] hover:bg-[#ffebd6] flex items-center justify-center text-xs font-bold text-[#c95b24] transition cursor-pointer relative">
+                <span id="stampPlaceholder" class="text-center leading-snug px-1">點我<br/>蓋章 ✨</span>
+                <div id="stampMark" class="hidden ink-stamp w-24 h-24 flex flex-col items-center justify-center text-center leading-tight p-1">
+                  <span class="text-[12px] font-extrabold tracking-tighter">2026.12.05</span>
+                  <span class="text-[12px] font-black my-0.5">台北順起來</span>
+                  <span class="text-[12px] font-bold">夫妻打卡 ✓</span>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PANEL 04 (FINALE) ==================== -->
+      <section id="panel-4" data-step="4" class="journal-panel rounded-2xl p-4 sm:p-7 bg-[#fffaf1] border-2 border-[#e4d5bf] shadow-sm transition-shadow">
+        <div class="text-center mb-6">
+          <span class="inline-block px-3 py-0.5 rounded-md bg-[#3c2f27] text-[#fdf9f1] text-xs font-bold tracking-wider mb-2">第 04 格 · FINALE</span>
+          <h2 class="font-serif-tc text-xl sm:text-2xl font-bold text-[#2f2621]">今日回憶收藏 · 雙拍立得與給老婆的小紙條</h2>
+          <p class="text-xs sm:text-sm text-[#7a685b] mt-1">點擊拍立得可以放大欣賞原圖喔 📸</p>
+        </div>
+
+        <!-- Dual Polaroid Spread -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-2xl mx-auto mb-8 px-2">
+          <!-- Polaroid 1 -->
+          <div class="relative flex flex-col items-center">
+            <div class="washi-sky w-24 h-5 -mb-2.5 z-10 -rotate-3 opacity-85 pointer-events-none"></div>
+            <div class="polaroid w-full max-w-[260px] -rotate-2" data-lightbox="photo1">
+              <div class="aspect-[3/4] overflow-hidden bg-[#f5efe6] rounded-sm">
+                <img id="polaroidImg1" src="" alt="14:35 總統府拍立得" class="w-full h-full object-cover" />
+              </div>
+              <div class="mt-3 text-center">
+                <p class="font-serif-tc text-sm font-bold text-[#2f2621]">14:35 · 總統府前</p>
+                <p class="text-xs text-[#7c6d63] mt-0.5">陽光、微風與滿杯手搖飲 ☀️</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Polaroid 2 -->
+          <div class="relative flex flex-col items-center">
+            <div class="washi-orange w-24 h-5 -mb-2.5 z-10 rotate-3 opacity-85 pointer-events-none"></div>
+            <div class="polaroid w-full max-w-[260px] rotate-2" data-lightbox="photo2">
+              <div class="aspect-[3/4] overflow-hidden bg-[#f5efe6] rounded-sm">
+                <img id="polaroidImg2" src="" alt="15:43 沈伯洋競選總部拍立得" class="w-full h-full object-cover" />
+              </div>
+              <div class="mt-3 text-center">
+                <p class="font-serif-tc text-sm font-bold text-[#2f2621]">15:43 · 競選總部</p>
+                <p class="text-xs text-[#7c6d63] mt-0.5">暖橘街頭與滿滿好心情 🧡</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Sealed Love Note Envelope -->
+        <div id="envelopeBox" class="max-w-xl mx-auto rounded-2xl bg-[#fdf3e7] border-2 border-[#e5c9a8] p-5 sm:p-6 relative shadow-sm">
+          <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-full bg-[#ea6c28]/15 border border-[#ea6c28]/40 flex items-center justify-center text-xl shrink-0">
+                💌
+              </div>
+              <div>
+                <h3 class="font-serif-tc text-base sm:text-lg font-bold text-[#2f2621]">給老婆的一張小紙條</h3>
+                <p class="text-xs text-[#7c6858]">來自今天全程負責拍照的老公</p>
+              </div>
+            </div>
+            <button id="btnEnvelope" type="button"
+              class="px-4 py-2 rounded-full bg-[#d6492a] hover:bg-[#be3c20] active:scale-95 text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer shrink-0">
+              拆開信封 ❤️
+            </button>
+          </div>
+
+          <!-- Hidden Letter Revealed on Open -->
+          <div class="letter-card">
+            <div class="rounded-xl bg-[#fffdf8] border border-[#e3d2bc] p-5 relative"
+                 style="background-image: repeating-linear-gradient(transparent, transparent 27px, rgba(186,166,143,0.22) 28px); line-height: 28px;">
+              <div id="letterDisplay" class="font-serif-tc text-sm sm:text-base text-[#362b24] whitespace-pre-line">親愛的老婆：
+
+今天也算是小水滴的熱血旅程，從陽光剛好的總統府，一路散步到超熱鬧的競選總部。
+不管是悠閒的藍天午後，還是人聲鼎沸的暖橘街頭，只要鏡頭裡有妳的笑容，這就是今天最棒的風景。❤️</div>
+
+              <!-- Optional Edit Mode for Husband -->
+              <div id="letterEditorWrap" class="hidden space-y-2 mt-2">
+                <textarea id="letterInput" rows="5"
+                  class="w-full rounded-lg border border-[#d6c2a8] bg-white p-3 text-sm text-[#2f2621] focus:outline-none focus:ring-2 focus:ring-[#ea6c28]"></textarea>
+                <div class="flex flex-wrap justify-end gap-2">
+                  <button id="btnCancelEdit" type="button" class="px-3 py-1.5 rounded-full bg-[#f0e6d8] text-[#5c4e44] text-xs font-medium cursor-pointer">取消</button>
+                  <button id="btnSaveEdit" type="button" class="px-3.5 py-1.5 rounded-full bg-[#ea6c28] text-white text-xs font-semibold cursor-pointer">套用文字</button>
+                </div>
+              </div>
+
+              <div class="mt-4 pt-3 border-t border-dashed border-[#e2d3bf] flex flex-wrap items-center justify-between gap-2 text-xs text-[#8a7768]">
+                <span>2026.12.05 · 台北午後紀錄</span>
+                <div class="flex items-center gap-1.5 font-medium text-[#b85a2a]"><span>給最愛的老婆 ❤️</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip Stats Stickers -->
+        <div class="mt-7 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-2xl mx-auto">
+          <div class="rounded-xl bg-[#f4f9fd] border border-[#d3e5f2] p-3 text-center">
+            <div class="text-xs text-[#5d7a8f]">⏱ 旅途時長</div>
+            <div class="text-sm sm:text-base font-bold text-[#285573] mt-0.5">68 分鐘</div>
+          </div>
+          <div class="rounded-xl bg-[#f7f0f8] border border-[#e3d1e6] p-3 text-center">
+            <div class="text-xs text-[#7c5c80]">🎨 色溫變化</div>
+            <div class="text-sm sm:text-base font-bold text-[#5e3c63] mt-0.5">藍天 ➔ 暖橘</div>
+          </div>
+          <div class="rounded-xl bg-[#fff5e8] border border-[#f0d5b4] p-3 text-center">
+            <div class="text-xs text-[#8f6033]">🧋 手搖飲任務</div>
+            <div class="text-sm sm:text-base font-bold text-[#8c4b14] mt-0.5">100% 完食</div>
+          </div>
+          <div class="rounded-xl bg-[#fff1ee] border border-[#f5ccc4] p-3 text-center">
+            <div class="text-xs text-[#9c4c3f]">❤️ 約會評分</div>
+            <div class="text-sm sm:text-base font-bold text-[#b83622] mt-0.5">★★★★★</div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-5 px-6 text-center border-t-2 border-dashed border-[#dfd2be] text-xs text-[#8c7b6d]">
+      Made with ❤️ · 2026.12.05 Taipei Afternoon Watercolor Journal × 4-Panel Motion Comic
+    </footer>
+  </main>
+
+  <!-- Polaroid Lightbox Modal -->
+  <div id="lightbox" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="relative max-w-md w-full bg-white rounded-xl p-3 shadow-2xl">
+      <button id="lightboxClose" type="button"
+        class="absolute -top-3 -right-3 w-9 h-9 rounded-full bg-[#2f2621] text-white text-sm font-bold shadow-lg flex items-center justify-center cursor-pointer hover:scale-105 transition">
+        ✕
+      </button>
+      <img id="lightboxImg" src="" alt="原圖放大預覽" class="w-full max-h-[75vh] object-contain rounded-lg bg-[#f6f1e9]" />
+      <p id="lightboxCaption" class="text-center font-serif-tc text-sm font-bold text-[#2f2621] mt-2.5 pb-1"></p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // ---------- Lightweight Web Audio SFX (zero external files) ----------
+      let soundEnabled = true;
+      let audioCtx = null;
+
+      function ensureAudio() {
+        if (!soundEnabled) return null;
+        if (!audioCtx) {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (Ctx) audioCtx = new Ctx();
+        }
+        if (audioCtx && audioCtx.state === 'suspended') {
+          audioCtx.resume().catch(() => {});
+        }
+        return audioCtx;
+      }
+
+      function playTone(freq, duration, type = 'sine', gainVal = 0.08, delay = 0) {
+        const ctx = ensureAudio();
+        if (!ctx) return;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, ctx.currentTime + delay);
+        gain.gain.setValueAtTime(0.0001, ctx.currentTime + delay);
+        gain.gain.exponentialRampToValueAtTime(gainVal, ctx.currentTime + delay + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + delay + duration);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(ctx.currentTime + delay);
+        osc.stop(ctx.currentTime + delay + duration + 0.02);
+      }
+
+      function playShutter() {
+        playTone(900, 0.04, 'triangle', 0.06, 0);
+        playTone(520, 0.06, 'sine', 0.05, 0.045);
+      }
+
+      function playPop() {
+        playTone(540, 0.07, 'sine', 0.07, 0);
+        playTone(760, 0.08, 'sine', 0.06, 0.05);
+      }
+
+      function playChime() {
+        playTone(523.25, 0.16, 'sine', 0.07, 0);
+        playTone(659.25, 0.16, 'sine', 0.07, 0.09);
+        playTone(783.99, 0.25, 'sine', 0.08, 0.18);
+        playTone(1046.5, 0.35, 'sine', 0.06, 0.27);
+      }
+
+      function playStampSound() {
+        playTone(180, 0.09, 'triangle', 0.12, 0);
+        playTone(110, 0.12, 'sine', 0.1, 0.04);
+        playTone(660, 0.14, 'sine', 0.05, 0.12);
+      }
+
+      // Sound toggle button
+      const btnSound = document.getElementById('btnSound');
+      const soundIcon = document.getElementById('soundIcon');
+      const soundLabel = document.getElementById('soundLabel');
+      btnSound.addEventListener('click', () => {
+        soundEnabled = !soundEnabled;
+        soundIcon.textContent = soundEnabled ? '🔊' : '🔇';
+        soundLabel.textContent = soundEnabled ? '音效開' : '靜音';
+        if (soundEnabled) playPop();
+      });
+
+      // ---------- Confetti helper ----------
+      function launchConfetti(originEl, emojis = ['❤️', '✨', '🌸', '🧡', '🎉']) {
+        const rect = originEl.getBoundingClientRect();
+        const cx = rect.left + rect.width / 2;
+        const cy = rect.top + rect.height / 2;
+        for (let i = 0; i < 16; i++) {
+          const el = document.createElement('span');
+          el.className = 'confetti-piece';
+          el.textContent = emojis[i % emojis.length];
+          const angle = (Math.PI * 2 * i) / 16 + (Math.random() - 0.5) * 0.4;
+          const dist = 55 + Math.random() * 95;
+          el.style.left = cx + 'px';
+          el.style.top = cy + 'px';
+          el.style.setProperty('--dx', Math.cos(angle) * dist + 'px');
+          el.style.setProperty('--dy', (Math.sin(angle) * dist - 30) + 'px');
+          el.style.setProperty('--rot', ((Math.random() - 0.5) * 320) + 'deg');
+          document.body.appendChild(el);
+          setTimeout(() => el.remove(), 1900);
+        }
+      }
+
+      // ---------- Scroll reveal & route sync ----------
+      const panels = document.querySelectorAll('.journal-panel');
+      const navStops = document.querySelectorAll('.nav-stop');
+      const teaBar = document.getElementById('teaBar');
+      const teaText = document.getElementById('teaText');
+
+      const teaStates = {
+        '1': { pct: '100%', text: '100%' },
+        '2': { pct: '30%', text: '剩一口' },
+        '3': { pct: '0%', text: '已完食' },
+        '4': { pct: '0%', text: '滿幸福' }
+      };
+
+      function activateStep(step) {
+        navStops.forEach((btn, idx) => {
+          const active = String(idx + 1) === String(step);
+          btn.classList.remove('bg-[#5ba4cf]/15', 'text-[#2c6b91]', 'border-[#5ba4cf]/40', 'bg-[#ea6c28]/15', 'text-[#c44e14]', 'border-[#ea6c28]/40', 'font-semibold');
+          if (active) {
+            btn.classList.add('font-semibold');
+            if (Number(step) >= 3) {
+              btn.classList.add('bg-[#ea6c28]/15', 'text-[#c44e14]', 'border-[#ea6c28]/40');
+            } else {
+              btn.classList.add('bg-[#5ba4cf]/15', 'text-[#2c6b91]', 'border-[#5ba4cf]/40');
+            }
+          } else {
+            btn.classList.add('text-[#6d5d53]', 'border-transparent');
+          }
+        });
+        const t = teaStates[step] || teaStates['1'];
+        teaBar.style.width = t.pct;
+        teaText.textContent = t.text;
+      }
+
+      function revealBubbles(step) {
+        const bubbles = document.querySelectorAll(`[data-pop="${step}"]`);
+        bubbles.forEach((b, i) => {
+          setTimeout(() => {
+            b.classList.remove('pop-hidden');
+            b.classList.add('pop-visible');
+          }, 220 + i * 260);
+        });
+      }
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in-view');
+            const step = entry.target.dataset.step;
+            revealBubbles(step);
+            if (entry.intersectionRatio >= 0.35) {
+              activateStep(step);
+            }
+          }
+        });
+      }, { threshold: [0.15, 0.4] });
+
+      panels.forEach((p) => observer.observe(p));
+      // Immediately reveal Panel 1 on load
+      setTimeout(() => {
+        document.getElementById('panel-1').classList.add('in-view');
+        revealBubbles('1');
+      }, 120);
+
+      // Nav click scroll
+      navStops.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = document.getElementById(btn.dataset.target);
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            playPop();
+          }
+        });
+      });
+
+      // ---------- Art <-> Real Photo Flip Logic ----------
+      let allShowingPhotos = false;
+
+      function setStagePhoto(id, showPhoto, withFlash = true) {
+        const stage = document.getElementById(`stage-${id}`);
+        const flash = document.getElementById(`flash-${id}`);
+        const btn = stage.querySelector('.flip-btn');
+        const label = btn.querySelector('.flip-label');
+        const overlay = stage.querySelector('.art-overlay');
+
+        if (showPhoto) {
+          stage.classList.add('showing-photo');
+          if (overlay) overlay.style.opacity = '0';
+          label.textContent = '切回水彩插畫';
+        } else {
+          stage.classList.remove('showing-photo');
+          if (overlay) overlay.style.opacity = '1';
+          label.textContent = '翻看現場原圖';
+        }
+
+        if (withFlash && flash) {
+          flash.classList.remove('shutter-active');
+          void flash.offsetWidth;
+          flash.classList.add('shutter-active');
+          playShutter();
+        }
+      }
+
+      document.querySelectorAll('.flip-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.flip;
+          const stage = document.getElementById(`stage-${id}`);
+          const nextState = !stage.classList.contains('showing-photo');
+          setStagePhoto(id, nextState, true);
+        });
+      });
+
+      const btnToggleAllPhotos = document.getElementById('btnToggleAllPhotos');
+      const toggleAllLabel = document.getElementById('toggleAllLabel');
+      btnToggleAllPhotos.addEventListener('click', () => {
+        allShowingPhotos = !allShowingPhotos;
+        setStagePhoto('1', allShowingPhotos, true);
+        setStagePhoto('3', allShowingPhotos, false);
+        toggleAllLabel.textContent = allShowingPhotos ? '全部切回水彩插畫' : '切換看現場原圖';
+      });
+
+      // ---------- Interactive Boba Sip Mini-Game (Panel 2) ----------
+      let sipsLeft = 3;
+      const btnSip = document.getElementById('btnSip');
+      const sipMeter = document.getElementById('sipMeter');
+      const sipStatus = document.getElementById('sipStatus');
+      const sipMsg = document.getElementById('sipMsg');
+      const sipFloatArea = document.getElementById('sipFloatArea');
+      const sipLines = [
+        '咕嚕咕嚕～好喝！(+30 幸福)',
+        '快吸到底了，珍珠好吃！(+60 幸福)',
+        '嘶嘶嘶——喝光光啦！任務完成 🎉'
+      ];
+
+      btnSip.addEventListener('click', () => {
+        playPop();
+        if (sipsLeft > 0) {
+          const line = sipLines[3 - sipsLeft];
+          sipsLeft--;
+          sipMeter.style.width = (sipsLeft * 25) + '%';
+          sipStatus.textContent = sipsLeft > 0 ? `剩 ${sipsLeft} 口` : '已完食 😋';
+          sipMsg.textContent = line;
+
+          const floater = document.createElement('span');
+          floater.textContent = sipsLeft === 0 ? '🧋 完食！❤️' : '🫧 +幸福';
+          floater.style.cssText = 'position:absolute;left:50%;bottom:12px;font-size:12px;font-weight:700;color:#c95b24;animation:bubbleRise 0.9s ease-out forwards;';
+          sipFloatArea.appendChild(floater);
+          setTimeout(() => floater.remove(), 950);
+
+          if (sipsLeft === 0) {
+            btnSip.textContent = '再來一杯 ↺';
+            teaBar.style.width = '0%';
+            teaText.textContent = '已完食';
+            playChime();
+            launchConfetti(btnSip, ['🧋', '✨', '❤️', '😋']);
+          }
+        } else {
+          sipsLeft = 3;
+          sipMeter.style.width = '75%';
+          sipStatus.textContent = '剩 3 口';
+          sipMsg.textContent = '手搖飲滿血復活！';
+          btnSip.textContent = '吸一大口！😋';
+        }
+      });
+
+      // ---------- Interactive Stamp (Panel 3) ----------
+      let stamped = false;
+      const btnStamp = document.getElementById('btnStamp');
+      const stampPlaceholder = document.getElementById('stampPlaceholder');
+      const stampMark = document.getElementById('stampMark');
+      const stampHint = document.getElementById('stampHint');
+
+      btnStamp.addEventListener('click', () => {
+        if (!stamped) {
+          stamped = true;
+          stampPlaceholder.classList.add('hidden');
+          stampMark.classList.remove('hidden');
+          stampMark.classList.add('stamp-active');
+          btnStamp.classList.remove('border-dashed');
+          btnStamp.classList.add('border-transparent', 'bg-transparent');
+          stampHint.textContent = '蓋章完成！2026.12.05 台北順起來回憶已封存 🧡';
+          playStampSound();
+          launchConfetti(btnStamp, ['🧡', '✨', '🔥', '③']);
+        } else {
+          stampMark.classList.remove('stamp-active');
+          void stampMark.offsetWidth;
+          stampMark.classList.add('stamp-active');
+          playStampSound();
+        }
+      });
+
+      // ---------- Envelope Open & Custom Note Editor (Panel 4) ----------
+      const envelopeBox = document.getElementById('envelopeBox');
+      const btnEnvelope = document.getElementById('btnEnvelope');
+      let envelopeOpened = false;
+
+      function openEnvelope(withEffects = true) {
+        if (!envelopeOpened) {
+          envelopeOpened = true;
+          envelopeBox.classList.add('envelope-open');
+          btnEnvelope.textContent = '收起小紙條 💌';
+          if (withEffects) {
+            playChime();
+            launchConfetti(btnEnvelope, ['❤️', '💌', '✨', '🌸', '🧡']);
+          }
+        }
+      }
+
+      btnEnvelope.addEventListener('click', () => {
+        if (!envelopeOpened) {
+          openEnvelope(true);
+        } else {
+          envelopeOpened = false;
+          envelopeBox.classList.remove('envelope-open');
+          btnEnvelope.textContent = '拆開信封 ❤️';
+          playPop();
+        }
+      });
+
+      const letterDisplay = document.getElementById('letterDisplay');
+      const letterEditorWrap = document.getElementById('letterEditorWrap');
+      const letterInput = document.getElementById('letterInput');
+      const btnEditNote = document.getElementById('btnEditNote');
+      const btnCancelEdit = document.getElementById('btnCancelEdit');
+      const btnSaveEdit = document.getElementById('btnSaveEdit');
+      const btnDownloadHtml = document.getElementById('btnDownloadHtml');
+
+      if (btnEditNote) btnEditNote.addEventListener('click', () => {
+        letterInput.value = letterDisplay.textContent;
+        letterDisplay.classList.add('hidden');
+        letterEditorWrap.classList.remove('hidden');
+        letterInput.focus();
+      });
+
+      btnCancelEdit.addEventListener('click', () => {
+        letterEditorWrap.classList.add('hidden');
+        letterDisplay.classList.remove('hidden');
+      });
+
+      btnSaveEdit.addEventListener('click', () => {
+        const val = letterInput.value.trim();
+        if (val) letterDisplay.textContent = val;
+        letterEditorWrap.classList.add('hidden');
+        letterDisplay.classList.remove('hidden');
+        playChime();
+      });
+
+      // Export a standalone HTML copy with any customized letter text baked in!
+      if (btnDownloadHtml) btnDownloadHtml.addEventListener('click', () => {
+        const clone = document.documentElement.cloneNode(true);
+        const cloneEditor = clone.querySelector('#letterEditorWrap');
+        const cloneDisplay = clone.querySelector('#letterDisplay');
+        if (cloneEditor) cloneEditor.classList.add('hidden');
+        if (cloneDisplay) {
+          cloneDisplay.classList.remove('hidden');
+          cloneDisplay.textContent = letterDisplay.textContent;
+        }
+        const htmlStr = '<!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([htmlStr], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = '20261205_給老婆的台北午後散步手帳.html';
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        playChime();
+      });
+
+      // ---------- Polaroid Lightbox ----------
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxCaption = document.getElementById('lightboxCaption');
+      const lightboxClose = document.getElementById('lightboxClose');
+
+      document.getElementById('polaroidImg1').src = document.querySelector('#stage-1 .photo-layer').src;
+      document.getElementById('polaroidImg2').src = document.querySelector('#stage-3 .photo-layer').src;
+      const photoMap = {
+        photo1: { src: document.querySelector('#stage-1 .photo-layer').src, cap: '2026.12.05 14:35 · 總統府前的暖陽與手搖飲 ☀️' },
+        photo2: { src: document.querySelector('#stage-3 .photo-layer').src, cap: '2026.12.05 15:43 · 沈伯洋競選總部「台北順起來」🧡' }
+      };
+
+      document.querySelectorAll('[data-lightbox]').forEach((el) => {
+        el.addEventListener('click', () => {
+          const item = photoMap[el.dataset.lightbox];
+          if (!item) return;
+          lightboxImg.src = item.src;
+          lightboxCaption.textContent = item.cap;
+          lightbox.classList.remove('hidden');
+          playPop();
+        });
+      });
+
+      function closeLightbox() {
+        lightbox.classList.add('hidden');
+      }
+      lightboxClose.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+
+      // ---------- Auto-Play Motion Comic Director ----------
+      const btnAutoPlay = document.getElementById('btnAutoPlay');
+      const playIcon = document.getElementById('playIcon');
+      const playLabel = document.getElementById('playLabel');
+      let playing = false;
+      let timers = [];
+
+      function stopAutoPlay() {
+        playing = false;
+        timers.forEach((t) => clearTimeout(t));
+        timers = [];
+        panels.forEach((p) => p.classList.remove('panel-spotlight'));
+        playIcon.textContent = '▶';
+        playLabel.textContent = '播放動態四格故事';
+      }
+
+      function schedule(fn, ms) {
+        timers.push(setTimeout(fn, ms));
+      }
+
+      btnAutoPlay.addEventListener('click', () => {
+        if (playing) {
+          stopAutoPlay();
+          return;
+        }
+        playing = true;
+        playIcon.textContent = '⏸';
+        playLabel.textContent = '停止播放';
+        playPop();
+
+        // Reset both panels to illustration first for clean storytelling
+        setStagePhoto('1', false, false);
+        setStagePhoto('3', false, false);
+        allShowingPhotos = false;
+        toggleAllLabel.textContent = '切換看現場原圖';
+
+        const focusPanel = (id, step) => {
+          panels.forEach((p) => p.classList.remove('panel-spotlight'));
+          const el = document.getElementById(id);
+          el.classList.add('in-view', 'panel-spotlight');
+          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          activateStep(step);
+          revealBubbles(step);
+        };
+
+        // Scene 1: Art -> brief peek at real photo -> back to art
+        focusPanel('panel-1', '1');
+        schedule(() => setStagePhoto('1', true, true), 2600);
+        schedule(() => setStagePhoto('1', false, false), 4700);
+
+        // Scene 2: Couple strolling + drink draining
+        schedule(() => {
+          focusPanel('panel-2', '2');
+          playPop();
+        }, 5600);
+
+        // Scene 3: Orange HQ -> brief peek at real photo -> stamp!
+        schedule(() => {
+          focusPanel('panel-3', '3');
+          playPop();
+        }, 10000);
+        schedule(() => setStagePhoto('3', true, true), 12600);
+        schedule(() => setStagePhoto('3', false, false), 14700);
+        schedule(() => {
+          if (!stamped) btnStamp.click();
+        }, 15400);
+
+        // Scene 4: Finale + open love note envelope!
+        schedule(() => {
+          focusPanel('panel-4', '4');
+          openEnvelope(true);
+        }, 17200);
+
+        schedule(() => {
+          stopAutoPlay();
+        }, 20500);
+      });
+    })();
+  </script>
+</body>
+</html>
